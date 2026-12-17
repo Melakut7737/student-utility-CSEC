@@ -4,7 +4,7 @@ const students = [
   { name: "Sara", score: 85, track: "Frontend" },
   { name: "Samuel", score: 58, track: "Backend" }
 ];
-//function calculateGrade(){}; traditional way of declaring function
+        //function calculateGrade(){}; traditional way of declaring function
 
    //function first to calculate grade of each students
 const calculateGrade=(score)=>{
@@ -21,7 +21,7 @@ const calculateGrade=(score)=>{
         return "F";
     }
 };
- //console.log(calculateGrade(90));
+console.log(calculateGrade(90));
 
 
         //function 2nd to filter students by their score
@@ -30,7 +30,7 @@ const filterStudents = (students, minscore) => {
         return student.score >= minscore;
     });
 };
-//console.log(filterStudents(students,90));
+console.log(filterStudents(students,90));
 
 
         //function 3rd to calculate the averagescore of students.
@@ -51,7 +51,7 @@ const averageScore = (students) => {
 
     return Number(average.toFixed(2));
 };
-//console.log(averageScore(students));
+console.log(averageScore(students));
 
 
 
@@ -63,11 +63,9 @@ const searchByName = (students, query) => {
 };
 
 
-/*
+
 console.log(searchByName(students, "sa"));
 console.log(searchByName(students, "HANA"));
-console.log(searchByName(students, "da"));
-*/
 
 
           //fuction 5th 
@@ -98,4 +96,4 @@ const getSummary = (students) => {
         passRate: passRate
     };
 };
-//console.log(getSummary(students));
+console.log(getSummary(students));
